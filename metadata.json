@@ -1,0 +1,8 @@
+{
+  "name": "NovaGrade",
+  "description": "Sistem Instituțional Modern de Evaluare, Repartizare și Management Securizat al Examenelor Naționale.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
